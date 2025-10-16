@@ -1,1 +1,11 @@
 Git is a version control system which helps to track changes in code and collaborate with others. Github is a cloud-based hosting service for Git repos. It gives ann interface for Git projects to make it easier to use Git. 
+
+
+git add <file> only adds a singular file, git add . adds all changes made in the current directory, and git add -A adds all changes made in the repos
+
+
+git push uploads local repo content to a remote repo
+git pull used to fetch and download content from a remote repo and update the local repo to match that content
+
+git fetch - downloads changes from a remote repo without merging them
+git pull - performs get fetch and also merges to integrate changes into local branch
