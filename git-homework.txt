@@ -1,0 +1,1 @@
+Git is a version control system which helps to track changes in code and collaborate with others. Github is a cloud-based hosting service for Git repos. It gives ann interface for Git projects to make it easier to use Git. 
